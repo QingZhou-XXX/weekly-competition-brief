@@ -1,0 +1,44 @@
+[
+  {
+    "id": "yau_math_competition",
+    "name": "丘成桐大学生数学竞赛",
+    "enabled": true,
+    "type": "direct",
+    "url": "https://www.yau-contest.com/",
+    "parser_ref": "yau_math_competition_rules"
+  },
+ {
+    "id": "national_life_science_research",
+    "name": "全国大学生生命科学竞赛（科学探究类）",
+    "enabled": true,
+    "type": "direct",
+    "url": "https://www.culsc.cn/",
+    "parser_ref": "national_life_science_research_rules"
+  },
+  {
+    "id": "shenshui_cup_water_innovation",
+    "name": "“深水杯”全国大学生给排水科技创新大赛",
+    "enabled": true,
+    "type": "discoverable",
+    "category": "rotating_host",
+    "search_strategy": {
+      "platforms": [
+        "baidu",
+        "bing"
+      ],
+      "query_template": "\"深水杯全国大学生给排水科技创新大赛\" 通知 承办",
+      "fallback_domains": [
+        "waterchina.com"
+      ],
+      "time_range": "past_2_months"
+    }
+  },
+  {
+    "id": "china_smart_robot_creative",
+    "name": "中国高校智能机器人创意大赛",
+    "enabled": true,
+    "type": "direct",
+    "url": "http://www.robotcontest.cn/",
+    "parser_ref": "china_smart_robot_creative_rules"
+  }
+]

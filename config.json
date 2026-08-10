@@ -1,0 +1,8 @@
+{
+    "sender_email": "your-email@example.com",
+    "sender_password": "your-smtp-password-or-auth-code",
+    "receiver_emails": ["recipient@example.com"],
+    "smtp_server": "smtp.example.com",
+    "smtp_port": 465,
+    "time_window_days": 7
+}
